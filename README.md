@@ -1,7 +1,7 @@
-# PrettyPlotter
-A GUI for presenting UVPD expermental data.
+# SpectroPlotter
+A GUI for presenting UVPD experimental data.
 
-Additionnal details to follow.
+Additional details to follow.
 
 ## Prerequisites and Installation
 The GUI can be launched immediately via main.py.
@@ -17,8 +17,8 @@ Install the necessary Python modules using ```pip``` in your command prompt:
    pip install matplotlib datetime pyside6 numpy csv latex scienceplots sys pathlib
    ```
 
-## CLoning the directory
-To clone the PrettyPlotter (SpectroPLotter) repository, open your terminal or command prompt and entter the following command:
+## Cloning the directory
+To clone the PrettyPlotter (SpectroPLotter) repository, open your terminal or command prompt and enter the following command:
 
 ```bash
    git clone LINK HERE /path/to/your/desired/directory
