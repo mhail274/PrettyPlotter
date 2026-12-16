@@ -21,7 +21,7 @@ Install the necessary Python modules using ```pip``` in your command prompt:
 To clone the PrettyPlotter (SpectroPLotter) repository, open your terminal or command prompt and enter the following command:
 
 ```bash
-   git clone LINK HERE /path/to/your/desired/directory
+   git clone https://github.com/mhail274/PrettyPlotter.git /path/to/your/desired/directory
    ```
 
 Replace ```/path/to/your/desired/directory``` with the actual path where you want your directory to be cloned (```mkdir  DESIRED_DIRECTORY```). If the specified path doesn't exist, Git will create the necessary directories for you.
